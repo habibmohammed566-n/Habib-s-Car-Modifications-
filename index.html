@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habib Car Services - Luxury</title>
+<style>
+    body {
+        margin:0;
+        font-family: 'Arial', sans-serif;
+        background:#1a1a1a;
+        color:#fff;
+    }
+    h1,h2,h3 {
+        margin:0;
+    }
+    a {
+        text-decoration:none;
+    }
+    .section {
+        padding:20px;
+        border-radius:12px;
+        margin-bottom:20px;
+    }
+    .gradient-header {
+        background: linear-gradient(90deg, #000000, #434343);
+        text-align:center;
+        padding:30px 15px;
+        color:#FFD700;
+    }
+    .gradient-button {
+        background: linear-gradient(90deg,#FFD700,#FFC107);
+        color:#000;
+        font-weight:bold;
+        border:none;
+        border-radius:8px;
+        padding:15px;
+        cursor:pointer;
+        transition: 0.3s;
+    }
+    .gradient-button:hover {
+        background: linear-gradient(90deg,#FFC107,#FFD700);
+        transform: scale(1.05);
+    }
+    input, select {
+        padding:10px;
+        margin-bottom:10px;
+        border-radius:5px;
+        border:2px solid #FFD700;
+        background:#333;
+        color:#fff;
+        transition: 0.3s;
+    }
+    input:focus, select:focus {
+        border-color:#FFC107;
+        outline:none;
+    }
+    .about { background: linear-gradient(90deg, #0d0d0d, #1a1a1a); color:#FFD700; }
+    .contact { background: linear-gradient(90deg, #111111, #222222); color:#FFD700; }
+    .form-section { background: linear-gradient(90deg,#333,#444); color:#fff; }
+    .modifications { background: linear-gradient(90deg,#222,#111); color:#FFD700; }
+    .footer { background: linear-gradient(90deg,#000,#111); text-align:center; padding:15px; color:#FFD700; border-radius:5px; }
+    img {
+        width:90%;
+        max-width:400px;
+        border-radius:12px;
+        border:4px solid #FFD700;
+        display:block;
+        margin:15px auto;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="gradient-header">
+    <h1>Habib Car Services</h1>
+    <p style="font-weight:bold;">Luxury Car Sales, Repairs & Modifications 🚗✨</p>
+</div>
+
+<!-- IMAGE -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/76/Luxury_cars_collage.jpg" alt="Luxury Cars">
+
+<div style="padding:15px;">
+
+<!-- ABOUT -->
+<div class="section about">
+    <h2>About Us</h2>
+    <p>
+        Habib Car Services specializes in buying, selling, repairing, and customizing luxury cars. 
+        From sleek modifications to complete restorations, we deliver premium quality and personalized service.
+    </p>
+</div>
+
+<!-- CONTACT -->
+<div class="section contact">
+    <h2>Contact</h2>
+    <p>📞 Phone: <b>074 967 8883</b></p>
+    <p>📧 Email: <b>habib@example.com</b></p>
+    <p>📍 Location: <b>5 Magalies Street</b></p>
+</div>
+
+<!-- CAR SERVICE & MODIFICATIONS FORM -->
+<div class="section form-section">
+    <h2>Tell Us About Your Car</h2>
+    <form action="https://formsubmit.co/habib@example.com" method="POST" style="display:flex; flex-direction:column;">
+
+        <label>Your Name:</label>
+        <input type="text" name="name" required placeholder="Your Name">
+
+        <label>Your Phone:</label>
+        <input type="text" name="phone" required placeholder="074 967 8883">
+
+        <label>Car You Have:</label>
+        <select name="car_have" required>
+            <option value="">Select Car</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Honda">Honda</option>
+            <option value="Ford">Ford</option>
+            <option value="BMW">BMW</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Model:</label>
+        <input type="text" name="model" placeholder="e.g., AMG 2020" required>
+
+        <label>What Needs Repair:</label>
+        <select name="repair" required>
+            <option value="">Select Issue</option>
+            <option value="Engine">Engine</option>
+            <option value="Brakes">Brakes</option>
+            <option value="Tyres">Tyres</option>
+            <option value="Paint">Paint</option>
+            <option value="Interior">Interior</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label>Car You Want to Buy:</label>
+        <select name="car_buy" required>
+            <option value="">Select Car</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Honda">Honda</option>
+            <option value="Ford">Ford</option>
+            <option value="BMW">BMW</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button type="submit" class="gradient-button" style="margin-top:10px;">Submit</button>
+    </form>
+</div>
+
+<!-- CAR MODIFICATIONS -->
+<div class="section modifications">
+    <h2>Car Modifications & Upgrades</h2>
+    <p>Choose the modifications or upgrades you are interested in:</p>
+    <form action="https://formsubmit.co/habib@example.com" method="POST" style="display:flex; flex-direction:column;">
+        <label><input type="checkbox" name="modifications[]" value="Spoiler"> Spoiler</label>
+        <label><input type="checkbox" name="modifications[]" value="Custom Paint"> Custom Paint</label>
+        <label><input type="checkbox" name="modifications[]" value="Alloy Wheels"> Alloy Wheels</label>
+        <label><input type="checkbox" name="modifications[]" value="Interior Upgrade"> Interior Upgrade</label>
+        <label><input type="checkbox" name="modifications[]" value="Performance Tuning"> Performance Tuning</label>
+        <button type="submit" class="gradient-button" style="margin-top:10px;">Submit Modifications</button>
+    </form>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 Habib Car Services
+</div>
+
+</body>
+</html>
